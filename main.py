@@ -49,8 +49,7 @@ EMBEDDING_SIZE = args.embedding_size
 DIAG_NUM = 1958
 PROC_NUM = 1430
 MED_NUM = 131
-COUNT=5
-# COUNT = 3
+COUNT=100
 
 # print('#########################################')
 # print('Current model: '+args.model)
