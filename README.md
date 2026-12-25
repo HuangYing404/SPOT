@@ -1,11 +1,4 @@
 
-# enviroment set up
- ```bash SPOT
-    conda create -n SPOT python==3.9
-    conda activate SPOT
-    pip install -r requirements
- ```
-
 ## MIMIC-III ours
  ```bash
     python main.py --model mlp --batch-size 32  --w1 1e-5 --w2 1e-5 --presence-obj
