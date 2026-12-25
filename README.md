@@ -1,10 +1,4 @@
 
-# data prepare
- ```bash
-    cat data* > data.tar
-    tar xvf data.tar
- ```
-
 # enviroment set up
  ```bash SPOT
     conda create -n SPOT python==3.9
